@@ -63,6 +63,7 @@ RUN yarn --cwd packages/backend build
 RUN mkdir packages/backend/dist/skeleton packages/backend/dist/bundle \
     && tar xzf packages/backend/dist/skeleton.tar.gz -C packages/backend/dist/skeleton \
     && tar xzf packages/backend/dist/bundle.tar.gz -C packages/backend/dist/bundle
+RUN find packages/backend/dist/bundle -name "*.map" -type f -delete
 
 # Stage 3 - Build the actual backend image and install production dependencies
 FROM base
