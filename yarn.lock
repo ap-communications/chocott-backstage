@@ -1350,34 +1350,34 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@backstage-community/plugin-github-actions@npm:^1.0.0":
-  version: 1.6.0
-  resolution: "@backstage-community/plugin-github-actions@npm:1.6.0"
+"@backstage-community/plugin-github-actions@npm:^1.7.1":
+  version: 1.7.1
+  resolution: "@backstage-community/plugin-github-actions@npm:1.7.1"
   dependencies:
-    "@backstage/catalog-model": "npm:^1.10.2"
-    "@backstage/core-compat-api": "npm:^0.5.16"
-    "@backstage/core-components": "npm:^0.18.15"
-    "@backstage/core-plugin-api": "npm:^1.12.11"
-    "@backstage/frontend-plugin-api": "npm:^0.18.2"
-    "@backstage/integration": "npm:^2.1.3"
-    "@backstage/integration-react": "npm:^1.2.23"
-    "@backstage/plugin-catalog-react": "npm:^3.3.0"
-    "@backstage/ui": "npm:^0.19.0"
+    "@backstage/catalog-model": "npm:^1.10.3"
+    "@backstage/core-compat-api": "npm:^0.6.0"
+    "@backstage/core-components": "npm:^0.18.16"
+    "@backstage/core-plugin-api": "npm:^1.13.0"
+    "@backstage/frontend-plugin-api": "npm:^1.0.0"
+    "@backstage/integration": "npm:^2.2.0"
+    "@backstage/integration-react": "npm:^1.3.0"
+    "@backstage/plugin-catalog-react": "npm:^4.0.0"
+    "@backstage/ui": "npm:^0.20.0"
     "@material-ui/core": "npm:^4.12.2"
     "@material-ui/lab": "npm:4.0.0-alpha.61"
     "@octokit/rest": "npm:^19.0.3"
     "@remixicon/react": "npm:>=4.6.0 <4.9.0"
-    "@types/react": "npm:^16.13.1 || ^17.0.0 || ^18.0.0"
+    "@types/react": "npm:^18.0.0"
     git-url-parse: "npm:^14.0.0"
     luxon: "npm:^3.0.0"
     react-aria-components: "npm:^1.3.0"
     react-use: "npm:^17.2.4"
     zod: "npm:^4.0.0"
   peerDependencies:
-    react: ^16.13.1 || ^17.0.0 || ^18.0.0
-    react-dom: ^16.13.1 || ^17.0.0 || ^18.0.0
-    react-router-dom: 6.0.0-beta.0 || ^6.3.0
-  checksum: 10/f5cdfd223725025a9a2f033126fa38659b2469190235abc63353c4097174427bfbf7c679800cf13bdecbcf3805244b5a354b70975b7632490e90188df61e1de8
+    react: ^18.0.0
+    react-dom: ^18.0.0
+    react-router-dom: ^6.30.2
+  checksum: 10/a860fcaf5ce6dc5a25e98d28a005dd4aa0d3ecbee2cffde4039cf7d006a09bada36c798e3d098323c511bdda28a953e6f999d3443791301484991ee50d6e7915
   languageName: node
   linkType: hard
 
@@ -1648,7 +1648,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@backstage/catalog-model@npm:^1.10.1, @backstage/catalog-model@npm:^1.10.2, @backstage/catalog-model@npm:^1.10.4":
+"@backstage/catalog-model@npm:^1.10.1, @backstage/catalog-model@npm:^1.10.2, @backstage/catalog-model@npm:^1.10.3, @backstage/catalog-model@npm:^1.10.4":
   version: 1.10.4
   resolution: "@backstage/catalog-model@npm:1.10.4"
   dependencies:
@@ -2590,7 +2590,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@backstage/integration-react@npm:^1.2.22, @backstage/integration-react@npm:^1.2.23, @backstage/integration-react@npm:^1.3.1":
+"@backstage/integration-react@npm:^1.2.22, @backstage/integration-react@npm:^1.2.23, @backstage/integration-react@npm:^1.3.0, @backstage/integration-react@npm:^1.3.1":
   version: 1.3.1
   resolution: "@backstage/integration-react@npm:1.3.1"
   dependencies:
@@ -2611,7 +2611,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@backstage/integration@npm:^2.1.2, @backstage/integration@npm:^2.1.3, @backstage/integration@npm:^2.4.0":
+"@backstage/integration@npm:^2.1.2, @backstage/integration@npm:^2.2.0, @backstage/integration@npm:^2.4.0":
   version: 2.4.0
   resolution: "@backstage/integration@npm:2.4.0"
   dependencies:
@@ -3225,7 +3225,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@backstage/plugin-catalog-react@npm:^4.1.0":
+"@backstage/plugin-catalog-react@npm:^4.0.0, @backstage/plugin-catalog-react@npm:^4.1.0":
   version: 4.1.0
   resolution: "@backstage/plugin-catalog-react@npm:4.1.0"
   dependencies:
@@ -13477,7 +13477,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "app@workspace:packages/app"
   dependencies:
-    "@backstage-community/plugin-github-actions": "npm:^1.0.0"
+    "@backstage-community/plugin-github-actions": "npm:^1.7.1"
     "@backstage-community/plugin-tech-radar": "npm:^2.0.1"
     "@backstage/app-defaults": "npm:^1.8.1"
     "@backstage/catalog-model": "npm:^1.10.4"
