@@ -45,6 +45,8 @@ Backstageの利用を開始するには[公式ドキュメント(Getting Started
 ![system-overview](./chocott-contents/docs/system-overview.drawio.png)
 
 chocott-backstageに関する詳細な情報は[docs](./chocott-contents/docs/index.md)をご参照ください。
+なお、chocott-backstage はNew Frontend Systemに対応しておりますが、
+上記ドキュメントは以前の情報が含まれております。現在鋭意アップデートしております。
 
 ## 関連サービス
 
